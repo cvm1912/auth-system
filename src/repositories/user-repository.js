@@ -1,4 +1,4 @@
-const {crudRepository} = require('./index')
+const crudRepository = require('./curd-repository')
 const { User } = require('../models')
 
 class userRepository extends crudRepository{
