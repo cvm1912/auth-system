@@ -1,6 +1,6 @@
 const express = require('express');
 const dotenv = require('dotenv');
-const {serverConfig,loggerConfig} = require('../src/configs')
+const {serverConfig,loggerConfig} = require('./config')
 dotenv.config();
 
 const app = express();

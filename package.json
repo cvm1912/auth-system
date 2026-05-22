@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node --watch src/index.js"
+    "dev": "node --watch src/index.js",
+    
   },
   "repository": {
     "type": "git",
@@ -22,6 +23,10 @@
   "dependencies": {
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
+    "mysql2": "^3.22.3",
+    "mysql3": "^0.7.9",
+    "sequelize": "^6.37.8",
+    "sequelize-cli": "^6.6.5",
     "winston": "^3.19.0"
   }
 }
