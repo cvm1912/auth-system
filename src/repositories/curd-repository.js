@@ -1,6 +1,6 @@
-const { loggerConfig } = require('../configs')
+const { loggerConfig } = require('../config')
 const { StatusCodes } = require('http-status-codes');
-const {AppError}  = require('../utils/error')
+const { AppError } = require('../utils/error')
 class CrudRepository {
     constructor(model) {
         this.model = model;
@@ -22,7 +22,7 @@ class CrudRepository {
             return response;
         } catch (err) {
             loggerConfig.error(err);
-            throw err;1
+            throw err;
         }
     }
 
