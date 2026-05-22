@@ -1,5 +1,5 @@
 const { StatusCodes } = require('http-status-codes');
-const { ErrorResponse } = require('../utils/common');
+const { errorResponse: ErrorResponse } = require('../utils/common');
 
 function validateCreateRequest(req, res, next) {
     if (!req.body.email) {

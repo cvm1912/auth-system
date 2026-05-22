@@ -1,8 +1,8 @@
-const {userRoute} = require('./routes/index')
 const express = require('express');
 const dotenv = require('dotenv');
-const {serverConfig,loggerConfig} = require('./config')
 dotenv.config();
+const {userRoute} = require('./routes/index')
+const {serverConfig,loggerConfig} = require('./config')
 
 const app = express();
 app.use(express.json());

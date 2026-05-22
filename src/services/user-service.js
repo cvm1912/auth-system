@@ -9,7 +9,7 @@ async function createUser(data) {
         const user = await userRepo.create(data);
         return user;
     } catch (err) {
-        if (err.name == 'SequelizeValidationError') {
+        if (err.name == 'SequelizeValidationError' || err.name == 'SequelizeUniqueConstraintError') {
             throw new AppError(err.errors.map(e => e.message).join(', '), StatusCodes.BAD_REQUEST);
         }
         throw new AppError('Failed to create user', StatusCodes.INTERNAL_SERVER_ERROR);

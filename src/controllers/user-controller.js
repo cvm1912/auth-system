@@ -1,12 +1,12 @@
 const { userService } = require('../services');
 const { StatusCodes } = require('http-status-codes');
-const { SuccessResponse, ErrorResponse } = require('../utils/common');
+const { successResponse: SuccessResponse, errorResponse: ErrorResponse } = require('../utils/common');
 
 /**
  * POST : /users
  * req-body : { "email": "user@example.com", "password": "secret" }
  */
-async function createUser(req, res) {
+async function signup(req, res) {
     try {
         const user = await userService.createUser({
             email: req.body.email,
@@ -56,4 +56,4 @@ async function deleteUser(req, res) {
     }
 }
 
-module.exports = { createUser, getUser, deleteUser };
+module.exports = { signup, getUser, deleteUser };
